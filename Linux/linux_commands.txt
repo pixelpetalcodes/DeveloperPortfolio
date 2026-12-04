@@ -1,0 +1,31 @@
+LINUX COMMANDS AND THEIR USES
+
+1. whoami
+   Displays the current logged-in username.
+
+2. pwd
+   Displays the present working directory.
+
+3. ls -la
+   Lists all files and directories, including hidden files.
+
+4. uname -a
+   Displays Linux kernel and system information.
+
+5. lscpu
+   Displays CPU architecture and processor details.
+
+6. free -h
+   Displays RAM and memory usage in readable format.
+
+7. df -h
+   Displays disk space and storage information.
+
+8. mkdir
+   Creates a new directory.
+
+9. cd
+   Changes the current directory.
+
+10. cat
+    Displays the contents of a file.
